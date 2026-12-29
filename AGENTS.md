@@ -1,0 +1,23 @@
+# Instruções para agentes — projeto editorial
+
+## Objetivo
+
+Manter um livro técnico em português brasileiro, com Markdown como fonte canônica.
+
+## Fluxo de trabalho
+
+1. Leia o roadmap, o guia de estilo e o capítulo pertinente.
+2. Delimite o escopo solicitado; não desenvolva capítulos planejados sem autorização.
+3. Consulte fontes primárias para afirmações técnicas verificáveis; não invente referências, resultados ou versões.
+4. Preserve a separação entre fatos, propostas arquiteturais e hipóteses.
+5. Edite os arquivos Markdown do livro, não as saídas geradas em `dist/`.
+6. Execute `python scripts/validate_book.py` e, quando possível, renderize com Quarto.
+7. Registre mudanças relevantes em CHANGELOG.md e atualize o roadmap quando houver mudança de status.
+
+## Restrições
+
+- UTF-8, nomes em snake_case, exceto convenções de ferramentas (README.md, AGENTS.md, LICENSE, CHANGELOG.md).
+- Não alterar autoria, licença, publicação ou estrutura global sem decisão editorial.
+- Não expor secrets nem incluir dados internos de sistemas reais.
+- Não declarar revisão, teste ou publicação que não tenha sido realizado.
+- Não criar repositório remoto, executar push ou publicar sem autorização.

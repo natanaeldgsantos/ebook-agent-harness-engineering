@@ -1,0 +1,14 @@
+# Histórico editorial
+
+## 0.1.0 — 2026-12-29
+
+- Estrutura inicial do livro em oito partes e dezoito capítulos.
+- Apresentação, prefácio, introdução e capítulo 01 desenvolvidos.
+- Capítulos 02–18 identificados como planejados.
+- Glossário inicial, catálogos preliminares e referências verificadas para a abertura.
+- Guia editorial, regras, template, checklist, roadmap e configuração Quarto.
+- Validação local e definição inicial de CI.
+
+## Próximas edições
+
+Serão incrementadas conforme a revisão e inclusão de conteúdo. A versão descreve a evolução editorial, não compatibilidade de APIs.

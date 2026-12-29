@@ -1,0 +1,59 @@
+project:
+  type: book
+  output-dir: dist
+lang: pt-BR
+book:
+  title: "Agent Harness Engineering"
+  subtitle: "Projetando ambientes inteligentes, confiáveis e eficientes para o desenvolvimento de software com agentes de IA"
+  chapters:
+    - index.qmd
+    - book/preface.md
+    - book/introduction.md
+    - part: "I — Fundamentos"
+      chapters:
+        - book/part_01_foundations/01_agent_harness.md
+        - book/part_01_foundations/02_agent_runtime.md
+    - part: "II — Arquitetura"
+      chapters:
+        - book/part_02_architecture/03_project_structure.md
+        - book/part_02_architecture/04_context_engineering.md
+        - book/part_02_architecture/05_rules_and_policies.md
+    - part: "III — Capacidades"
+      chapters:
+        - book/part_03_capabilities/06_skill_engineering.md
+        - book/part_03_capabilities/07_tools_and_mcp.md
+    - part: "IV — Metodologias"
+      chapters:
+        - book/part_04_methodologies/08_discovery_and_grill_me.md
+        - book/part_04_methodologies/09_spec_driven_development.md
+        - book/part_04_methodologies/10_planning_and_state.md
+    - part: "V — Execução e orquestração"
+      chapters:
+        - book/part_05_execution/11_agent_orchestration.md
+        - book/part_05_execution/12_execution_environment.md
+        - book/part_05_execution/13_hooks_and_lifecycle.md
+    - part: "VI — Qualidade e segurança"
+      chapters:
+        - book/part_06_quality/14_verification.md
+        - book/part_06_quality/15_security_engineering.md
+    - part: "VII — Otimização"
+      chapters:
+        - book/part_07_optimization/16_observability_and_evals.md
+        - book/part_07_optimization/17_harness_optimization.md
+    - part: "VIII — Implementação"
+      chapters:
+        - book/part_08_implementation/18_harness_blueprint.md
+  appendices:
+    - book/appendices/glossary.md
+    - book/appendices/tools_catalog.md
+    - book/appendices/skills_catalog.md
+    - book/appendices/mcp_catalog.md
+    - book/appendices/references.md
+format:
+  html:
+    theme: cosmo
+    toc: true
+    number-sections: true
+    code-copy: true
+execute:
+  enabled: false

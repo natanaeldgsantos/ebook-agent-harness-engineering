@@ -1,0 +1,21 @@
+# Guia de estilo
+
+## Voz e linguagem
+
+- Português brasileiro, tom técnico e didático, sem jargão desnecessário.
+- Introduzir o termo inglês e seu significado na primeira ocorrência; depois manter a forma escolhida.
+- Preferir frases diretas e parágrafos com uma ideia principal.
+- Usar exemplos apenas quando relevantes para o conceito; não confundir ilustração com evidência.
+- Definir siglas na primeira ocorrência e manter o glossário.
+
+## Estrutura e formatação
+
+- Um arquivo Markdown por capítulo, com um único título H1.
+- Usar H2 para seções, H3 para subseções e listas apenas quando ajudam a leitura.
+- Números dos capítulos ficam no nome de arquivo e no sumário, não no título H1 (o Quarto pode numerá-los).
+- Diagramas Mermaid devem ter rótulos claros e explicação textual adjacente.
+- Caminhos e comandos em código inline; blocos de código com linguagem apropriada.
+
+## Referências
+
+Links Markdown legíveis apontam a fontes primárias. Registre fontes utilizadas em book/appendices/references.md e, quando pertinente, no BibTeX auxiliar. Não cite bibliografia que não foi consultada. Distinga documentação, relatos de experiência e evidência experimental.
