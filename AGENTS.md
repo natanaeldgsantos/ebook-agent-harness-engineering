@@ -14,6 +14,13 @@ Manter um livro técnico em português brasileiro, com Markdown como fonte canô
 6. Execute `python scripts/validate_book.py` e, quando possível, renderize com Quarto.
 7. Registre mudanças relevantes em CHANGELOG.md e atualize o roadmap quando houver mudança de status.
 
+## Skills editoriais selecionadas
+
+- [Doc Coauthoring — Anthropic](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): consultar na escrita e revisão de capítulos.
+- [Mermaid Diagrams — Softaworks](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md): consultar quando o conteúdo exigir um diagrama.
+
+Priorizar o conteúdo; não ampliar o catálogo de skills ou introduzir novas dependências sem necessidade e aprovação.
+
 ## Restrições
 
 - Priorizar GitHub Flavored Markdown em todos os arquivos do livro: títulos simples e blocos Mermaid com identificador `mermaid`, sem chaves.

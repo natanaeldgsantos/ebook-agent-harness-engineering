@@ -2,6 +2,8 @@
 
 ## Em desenvolvimento
 
+- Selecionadas somente Doc Coauthoring e Mermaid Diagrams como referências de trabalho editorial, sem adicionar dependências; foco no desenvolvimento do conteúdo.
+
 - Corrigidos títulos e diagramas Mermaid para renderização nativa no GitHub. O adaptador Quarto aplica suas extensões somente na cópia de publicação.
 
 - Sumário dedicado e navegação anterior/próximo em todos os capítulos, com links de retorno.

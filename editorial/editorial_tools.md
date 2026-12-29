@@ -8,12 +8,12 @@
 - BibTeX: metadados bibliográficos, sem duplicar a prosa.
 - Git e GitHub: histórico, revisão por pull request e colaboração.
 
-## Skills candidatas
+## Skills selecionadas
 
-- [Doc Coauthoring (Anthropic)](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): fluxo colaborativo de coleta de contexto, refinamento de seções e revisão como leitor. Candidata principal para os capítulos.
-- [Scientific writing (K-Dense AI)](https://github.com/K-Dense-AI/scientific-agent-skills/blob/main/docs/skill-guides/scientific-writing.md): rastreabilidade das afirmações, coerência entre métodos e resultados e revisão de manuscritos. Candidata para artigos científicos derivados.
+- [Doc Coauthoring (Anthropic)](https://github.com/anthropics/skills/blob/main/skills/doc-coauthoring/SKILL.md): apoiar a escrita colaborativa, organização e revisão dos capítulos.
+- [Mermaid Diagrams (Softaworks)](https://github.com/softaworks/agent-toolkit/blob/main/skills/mermaid-diagrams/SKILL.md): apoiar a criação de diagramas técnicos em Mermaid nativo do GitHub.
 
-As skills não foram instaladas nem avaliadas neste projeto. Popularidade, origem e documentação não substituem uma avaliação empírica. Antes de adotá-las, revisar instruções, dependências e efeitos; comparar um capítulo com e sem a skill, avaliando estrutura, exatidão, aderência ao estilo e custo.
+As duas skills serão usadas como guias sob demanda, sem instalação de pacotes adicionais nesta etapa. A prioridade é desenvolver o conteúdo, mantendo as validações e os formatos existentes. As demais skills, incluindo K-Dense, ficam fora do escopo atual e poderão ser reavaliadas somente quando houver necessidade concreta.
 
 ## Livro técnico e artigo científico
 
