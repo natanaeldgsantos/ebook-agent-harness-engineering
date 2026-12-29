@@ -2,6 +2,8 @@
 
 ## Em desenvolvimento
 
+- Corrigidos títulos e diagramas Mermaid para renderização nativa no GitHub. O adaptador Quarto aplica suas extensões somente na cópia de publicação.
+
 - Sumário dedicado e navegação anterior/próximo em todos os capítulos, com links de retorno.
 - Sumário disponível também na navegação do Quarto e verificado pelo validador.
 

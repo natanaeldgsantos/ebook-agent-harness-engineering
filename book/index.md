@@ -1,4 +1,4 @@
-# Apresentação {.unnumbered}
+# Apresentação
 
 **Agent Harness Engineering**
 

@@ -1,4 +1,4 @@
-# Introdução {.unnumbered}
+# Introdução
 
 ## Para quem é este livro
 

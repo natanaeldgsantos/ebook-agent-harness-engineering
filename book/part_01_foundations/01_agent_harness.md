@@ -37,7 +37,7 @@ Essas fronteiras são conceituais. Na prática, um produto pode agrupar vários 
 
 Chamaremos de **harness de projeto** a camada reutilizável de práticas, configurações, documentação e controles adicionada ao runtime. Essa definição é uma convenção do livro.
 
-```{mermaid}
+```mermaid
 flowchart TD
     H["Pessoa ou equipe: objetivo e decisões"]
     A["Agente + runtime"]
@@ -75,7 +75,7 @@ Também é preciso estabelecer condições de parada. Uma falha de teste pode ju
 
 Adotaremos uma arquitetura de referência com sete camadas. É uma divisão proposta para organizar o estudo; não é uma especificação oficial nem exige sete serviços separados.
 
-```{mermaid}
+```mermaid
 flowchart TD
     R["Runtime: modelo, agente e execução"]
     C["Contexto: instruções, conhecimento, memória"]

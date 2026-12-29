@@ -37,6 +37,9 @@ for path in ROOT.rglob("*.md"):
     if "dist" in path.relative_to(ROOT).parts:
         continue
     content = path.read_text(encoding="utf-8")
+    if "book" in path.relative_to(ROOT).parts:
+        if re.search(r"^# .*\{\.unnumbered\}\s*$|^\x60\x60\x60\{mermaid\}\s*$", content, re.M):
+            errors.append(f"Sintaxe específica do Quarto no Markdown canônico: {path.relative_to(ROOT)}")
     if not content.startswith("# "):
         errors.append(f"Título H1 inicial ausente: {path.relative_to(ROOT)}")
     if len(re.findall(r"^\x60\x60\x60", content, re.M)) % 2:

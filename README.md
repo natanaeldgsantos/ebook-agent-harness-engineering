@@ -8,7 +8,7 @@ Repositório indicado pelo autor: https://github.com/natanaeldgsantos/ebook-agen
 
 **Versão editorial:** 0.1.0 · **Idioma:** português brasileiro · **Estado:** edição em desenvolvimento.
 
-Este projeto usa Markdown como fonte única de verdade. O conteúdo cresce capítulo por capítulo. Não é necessário instalar o Quarto para ler ou editar o livro.
+Este projeto usa GitHub Flavored Markdown (GFM) como fonte única de verdade. O conteúdo cresce capítulo por capítulo. Não é necessário instalar o Quarto para ler ou editar o livro.
 
 ## Comece por aqui
 
@@ -47,11 +47,11 @@ Para publicar localmente, instale o [Quarto](https://quarto.org/docs/get-started
 
 ```bash
 quarto check
-quarto preview
-quarto render
+python scripts/publish_book.py preview
+python scripts/publish_book.py render
 ```
 
-A saída HTML fica em `dist/`. PDF, EPUB e DOCX são formatos futuros, não habilitados nesta edição.
+O script prepara uma cópia temporária compatível com Quarto, preservando os títulos e diagramas do Markdown original. A prévia usa uma cópia instantânea: execute novamente para carregar novas alterações. A saída HTML de render fica em `dist/`. PDF, EPUB e DOCX são formatos futuros, não habilitados nesta edição.
 
 Em um futuro repositório GitHub, recomenda-se começar privado e revisar o conteúdo antes de torná-lo público. Nenhum remoto é necessário para trabalhar localmente. Os termos de licença e a atribuição final de autoria ainda dependem de decisão editorial (consulte LICENSE).
 

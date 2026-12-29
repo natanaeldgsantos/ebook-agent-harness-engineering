@@ -16,6 +16,8 @@ Manter um livro técnico em português brasileiro, com Markdown como fonte canô
 
 ## Restrições
 
+- Priorizar GitHub Flavored Markdown em todos os arquivos do livro: títulos simples e blocos Mermaid com identificador `mermaid`, sem chaves.
+- Manter adaptações específicas do Quarto na camada de publicação.
 - UTF-8, nomes em snake_case, exceto convenções de ferramentas (README.md, AGENTS.md, LICENSE, CHANGELOG.md).
 - Não alterar autoria, licença, publicação ou estrutura global sem decisão editorial.
 - Não expor secrets nem incluir dados internos de sistemas reais.

@@ -1,4 +1,4 @@
-# Sumário {.unnumbered}
+# Sumário
 
 ## Abertura
 

@@ -1,4 +1,4 @@
-# Prefácio {.unnumbered}
+# Prefácio
 
 Ferramentas de IA podem gerar código, pesquisar documentação e executar testes. Entretanto, obter um resultado útil em uma tarefa isolada não equivale a estabelecer um processo de engenharia confiável.
 
