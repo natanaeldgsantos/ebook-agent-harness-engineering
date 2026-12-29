@@ -23,3 +23,9 @@
 ## Referências
 
 Links Markdown legíveis apontam a fontes primárias. Registre fontes utilizadas em book/appendices/references.md e, quando pertinente, no BibTeX auxiliar. Não cite bibliografia que não foi consultada. Distinga documentação, relatos de experiência e evidência experimental.
+
+## Status no sumário
+
+- Acrescentar o marcador literal `[pending]` ao lado do título de cada capítulo planejado ou em escrita.
+- Remover o marcador ao passar para em revisão ou aprovado, após desenvolver o texto.
+- Manter o status editorial no capítulo e no roadmap coerentes e executar `python scripts/sync_toc.py`; a validação rejeita divergências.

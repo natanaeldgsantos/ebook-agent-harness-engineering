@@ -10,6 +10,15 @@ Glossário inicial, ampliado conforme os capítulos.
 |---|---|
 | Agent Harness | Conjunto de mecanismos de software e engenharia que sustenta a execução controlada de agentes. |
 | Agent Runtime | Componente que coordena o ciclo de interação do agente com modelos e ferramentas. |
+| Agent Loop | Ciclo de interação com o modelo, processamento de ações e observações até uma condição de parada. |
+| Checkpoint | Registro de estado destinado a permitir uma retomada definida pela aplicação, sem garantir reversão de efeitos externos. |
+| Handoff | Transferência de responsabilidade para outro agente ou componente, conforme o runtime. |
+| Idempotência | Propriedade pela qual repetir uma operação idêntica mantém o efeito pretendido de executá-la uma única vez, nas condições previstas. |
+| Run | Execução de uma solicitação ou tarefa até uma condição de término ou interrupção. |
+| Sessão | Conjunto de interações ou execuções associado a um histórico ou objetivo mantido pela aplicação. |
+| Estado operacional | Registro do progresso, das observações e das decisões de uma tarefa. |
+| Compactação de contexto | Redução ou resumo de informações para caber na janela de contexto disponível. |
+| Guardrail | Controle destinado a validar entradas, saídas ou comportamento de uma ação. |
 | ADR | Architecture Decision Record; registro de decisão arquitetural. |
 | AGENTS.md | Convenção de arquivo de instruções para agentes, com suporte dependente do runtime. |
 | Agente | Sistema que usa modelo, contexto e ferramentas para perseguir um objetivo. |

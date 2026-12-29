@@ -2,6 +2,11 @@
 
 ## Em desenvolvimento
 
+- Sumário com marcadores `[pending]` sincronizados pelo status editorial dos capítulos; hook de pré-commit e verificação em CI para evitar divergências.
+
+- Capítulo 02 (Agent Runtime) desenvolvido, com pesquisa de fontes primárias e revisão técnica independente por agentes. Comparação contextual entre estratégias nativa, híbrida e própria.
+- Glossário, referências, roadmap e validador editorial atualizados para acompanhar a evolução dos capítulos.
+
 - Cabeçalho e rodapé de navegação padronizados nas 27 páginas do livro, com links relativos e validação da sequência de leitura.
 
 - Selecionadas somente Doc Coauthoring e Mermaid Diagrams como referências de trabalho editorial, sem adicionar dependências; foco no desenvolvimento do conteúdo.

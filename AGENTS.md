@@ -11,8 +11,9 @@ Manter um livro técnico em português brasileiro, com Markdown como fonte canô
 3. Consulte fontes primárias para afirmações técnicas verificáveis; não invente referências, resultados ou versões.
 4. Preserve a separação entre fatos, propostas arquiteturais e hipóteses.
 5. Edite os arquivos Markdown do livro, não as saídas geradas em `dist/`.
-6. Execute `python scripts/validate_book.py` e, quando possível, renderize com Quarto.
-7. Registre mudanças relevantes em CHANGELOG.md e atualize o roadmap quando houver mudança de status.
+6. Registre mudanças relevantes em CHANGELOG.md e atualize o status do capítulo e o roadmap em conjunto.
+7. Execute `python scripts/sync_toc.py` para sincronizar os marcadores `[pending]` e `python scripts/validate_book.py` antes de preparar o commit; quando possível, renderize com Quarto.
+8. Em clones locais, ative o hook versionado com `git config core.hooksPath .githooks`. Nunca desative a validação para contornar erros.
 
 ## Skills editoriais selecionadas
 

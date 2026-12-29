@@ -1,0 +1,11 @@
+#!/bin/sh
+# Valida somente os arquivos preparados para o commit, não alterações soltas.
+set -eu
+cd "$(git rev-parse --show-toplevel)"
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' 0
+git checkout-index --all --prefix="$snapshot/"
+if ! python "$snapshot/scripts/validate_book.py"; then
+    echo "Commit bloqueado. Corrija os erros, execute python scripts/sync_toc.py e prepare os arquivos novamente." >&2
+    exit 1
+fi

@@ -4,6 +4,8 @@ import os
 import re
 import sys
 
+from sync_toc import chapter_status, expected_toc, PENDING_STATUSES, DEVELOPED_STATUSES
+
 ROOT = Path(__file__).resolve().parents[1]
 errors = []
 chapters = sorted((ROOT / "book").glob("part_*/*.md"))
@@ -20,6 +22,12 @@ expected.update(p.relative_to(ROOT).as_posix() for p in chapters)
 expected.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "book/appendices").glob("*.md"))
 if set(configured) != expected or len(configured) != len(expected):
     errors.append("A lista de renderização difere dos arquivos esperados.")
+try:
+    original_toc, expected = expected_toc(ROOT)
+    if original_toc != expected:
+        errors.append("Marcadores do sumário desatualizados: execute python scripts/sync_toc.py.")
+except (OSError, ValueError) as error:
+    errors.append(str(error))
 toc_path = ROOT / "book/table_of_contents.md"
 toc_body = "\n".join(line for line in toc_path.read_text(encoding="utf-8").splitlines() if not line.startswith("**Agent Harness Engineering** ·")) if toc_path.is_file() else ""
 toc_links = re.findall(r"\[[^\]\n]+\]\(([^)\s]+)\)", toc_body)
@@ -52,12 +60,22 @@ for i, page in enumerate(pages):
     if len(lines) < 5 or lines[2] != expected_nav or lines[-1] != expected_nav:
         errors.append(f"Navegação superior/inferior incorreta: {page.relative_to(ROOT)}")
 
-if numbers == list(range(1,19)):
-    if len(chapters[0].read_text(encoding="utf-8").split()) < 1000:
-        errors.append("Capítulo 01 incompleto.")
-    for chapter in chapters[1:]:
-        if not re.search(r"Status editorial:\*\* planejado", chapter.read_text(encoding="utf-8")):
-            errors.append(f"Status planejado ausente: {chapter.name}")
+# O roadmap é atualizado conforme cada capítulo evolui.
+allowed_status = PENDING_STATUSES | DEVELOPED_STATUSES
+roadmap_text = (ROOT / "editorial/roadmap.md").read_text(encoding="utf-8")
+roadmap_rows = re.findall(r"^\|\s*(\d{2})\s*\|[^|]+\|\s*([^|]+)\|", roadmap_text, re.M)
+roadmap = {int(number): status.strip().split(" — ", 1)[0].casefold() for number, status in roadmap_rows}
+if len(roadmap_rows) != len(chapters) or set(roadmap) != set(numbers):
+    errors.append("O roadmap não contém exatamente os capítulos cadastrados.")
+for chapter, number in zip(chapters, numbers):
+    content = chapter.read_text(encoding="utf-8")
+    status = chapter_status(content)
+    if status not in allowed_status:
+        errors.append(f"Status editorial inválido ou ausente: {chapter.name}")
+    elif status != roadmap.get(number):
+        errors.append(f"Status editorial divergente do roadmap: {chapter.name}")
+    elif status in DEVELOPED_STATUSES and len(content.split()) < 1000:
+        errors.append(f"Capítulo em revisão ou aprovado incompleto: {chapter.name}")
 for path in ROOT.rglob("*.md"):
     if "dist" in path.relative_to(ROOT).parts:
         continue
@@ -77,4 +95,4 @@ for path in ROOT.rglob("*.md"):
 if errors:
     print("\n".join(errors), file=sys.stderr)
     sys.exit(1)
-print(f"OK: {len(chapters)} capítulos; configuração, links locais, status, cabeçalhos, rodapés e Markdown verificados.")
+print(f"OK: {len(chapters)} capítulos; configuração, links locais, status, marcadores do sumário, cabeçalhos, rodapés e Markdown verificados.")

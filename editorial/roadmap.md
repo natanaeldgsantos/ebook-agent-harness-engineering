@@ -1,11 +1,11 @@
 # Roadmap editorial
 
-Versão atual: 0.1.0. A próxima aula é o capítulo 02.
+Versão atual: 0.1.0. O capítulo 02 está desenvolvido e em revisão; a próxima aula planejada é o capítulo 03.
 
 | Capítulo | Título | Status |
 |---|---|---|
 | 01 | Fundamentos do Agent Harness | Em revisão — texto inicial desenvolvido |
-| 02 | Agent Runtime | Planejado |
+| 02 | Agent Runtime | Em revisão — texto inicial desenvolvido e revisado tecnicamente por agente |
 | 03 | Estrutura do projeto | Planejado |
 | 04 | Context Engineering | Planejado |
 | 05 | Rules & Policies | Planejado |
@@ -26,6 +26,6 @@ Versão atual: 0.1.0. A próxima aula é o capítulo 02.
 ## Marco de continuidade
 
 - Consolidar o capítulo 01 com o leitor.
-- Desenvolver o capítulo 02 após a solicitação.
+- Consolidar o capítulo 02 com o leitor antes de iniciar o capítulo 03.
 - Atualizar glossário e referências a cada capítulo.
 - Avaliar licença, autoria e repositório privado antes da publicação.

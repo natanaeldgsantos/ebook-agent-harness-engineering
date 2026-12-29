@@ -17,6 +17,7 @@ Este projeto usa GitHub Flavored Markdown (GFM) como fonte única de verdade. O 
 - [Prefácio](book/preface.md)
 - [Introdução](book/introduction.md)
 - [Capítulo 01 — Fundamentos do Agent Harness](book/part_01_foundations/01_agent_harness.md)
+- [Capítulo 02 — Agent Runtime](book/part_01_foundations/02_agent_runtime.md)
 - [Roadmap editorial](editorial/roadmap.md)
 - [Glossário](book/appendices/glossary.md)
 
@@ -40,8 +41,19 @@ Este projeto usa GitHub Flavored Markdown (GFM) como fonte única de verdade. O 
 Com Python 3.10 ou posterior, na raiz do projeto:
 
 ```bash
+python scripts/sync_toc.py
 python scripts/validate_book.py
 ```
+
+O marcador literal `[pending]` indica capítulos planejados ou em escrita; é removido dos capítulos em revisão ou aprovados. Atualize o status no capítulo e no roadmap e sincronize o sumário antes de preparar o commit.
+
+Ative o hook versionado uma vez em cada clone local (Git Bash ou terminal):
+
+```bash
+git config core.hooksPath .githooks
+```
+
+O pré-commit verifica os arquivos preparados no índice Git e bloqueia inconsistências. A mesma validação é executada pelo GitHub Actions em cada push e pull request, inclusive quando o commit não passa pelo hook local. Para apenas conferir os marcadores, use `python scripts/sync_toc.py --check`.
 
 Para publicar localmente, instale o [Quarto](https://quarto.org/docs/get-started/) e execute:
 
