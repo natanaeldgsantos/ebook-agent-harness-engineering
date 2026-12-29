@@ -13,6 +13,7 @@
 - Um arquivo Markdown por capítulo, com um único título H1.
 - Usar H2 para seções, H3 para subseções e listas apenas quando ajudam a leitura.
 - Números dos capítulos ficam no nome de arquivo e no sumário, não no título H1 (o Quarto pode numerá-los).
+- Manter o sumário centralizado em book/table_of_contents.md e os links de navegação entre capítulos.
 - Diagramas Mermaid devem ter rótulos claros e explicação textual adjacente.
 - Caminhos e comandos em código inline; blocos de código com linguagem apropriada.
 

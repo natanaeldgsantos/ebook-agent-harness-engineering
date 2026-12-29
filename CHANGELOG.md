@@ -1,5 +1,10 @@
 # Histórico editorial
 
+## Em desenvolvimento
+
+- Sumário dedicado e navegação anterior/próximo em todos os capítulos, com links de retorno.
+- Sumário disponível também na navegação do Quarto e verificado pelo validador.
+
 ## 0.1.0 — 2026-12-29
 
 - Estrutura inicial do livro em oito partes e dezoito capítulos.

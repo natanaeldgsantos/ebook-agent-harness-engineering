@@ -224,3 +224,7 @@ O próximo capítulo aprofundará o Agent Runtime: como o agente executa uma tar
 - Lopopolo, Ryan. [Alavancando o Codex em um mundo centrado no agente](https://openai.com/pt-BR/index/harness-engineering/). OpenAI, 11 de fevereiro de 2026. Relato de experiência.
 - Agent Skills. [Agent Skills Overview](https://agentskills.io/home). Documentação do formato.
 - Model Context Protocol. [What is the Model Context Protocol (MCP)?](https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro). Documentação introdutória.
+
+---
+
+[← Anterior](../introduction.md) · [Sumário](../table_of_contents.md) · [Próximo →](02_agent_runtime.md)

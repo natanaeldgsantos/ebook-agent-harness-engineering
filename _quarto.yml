@@ -9,6 +9,7 @@ book:
     - index.qmd
     - book/preface.md
     - book/introduction.md
+    - book/table_of_contents.md
     - part: "I — Fundamentos"
       chapters:
         - book/part_01_foundations/01_agent_harness.md

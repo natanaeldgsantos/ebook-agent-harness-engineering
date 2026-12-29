@@ -14,11 +14,19 @@ configured = re.findall(r"^\s*- ((?:book/[^\s]+\.md)|index\.qmd)\s*$", config, r
 for name in configured:
     if not (ROOT / name).is_file():
         errors.append(f"Arquivo da configuração não encontrado: {name}")
-expected = {"index.qmd", "book/preface.md", "book/introduction.md"}
+expected = {"index.qmd", "book/preface.md", "book/introduction.md", "book/table_of_contents.md"}
 expected.update(p.relative_to(ROOT).as_posix() for p in chapters)
 expected.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "book/appendices").glob("*.md"))
 if set(configured) != expected or len(configured) != len(expected):
     errors.append("A lista de renderização difere dos arquivos esperados.")
+toc_path = ROOT / "book/table_of_contents.md"
+toc_links = re.findall(r"\[[^\]\n]+\]\(([^)\s]+)\)", toc_path.read_text(encoding="utf-8")) if toc_path.is_file() else []
+for chapter in chapters:
+    relative = chapter.relative_to(ROOT / "book").as_posix()
+    if toc_links.count(relative) != 1:
+        errors.append(f"Capítulo ausente ou duplicado no sumário: {relative}")
+    if "[Sumário](../table_of_contents.md)" not in chapter.read_text(encoding="utf-8"):
+        errors.append(f"Link de retorno ao sumário ausente: {relative}")
 if numbers == list(range(1,19)):
     if len(chapters[0].read_text(encoding="utf-8").split()) < 1000:
         errors.append("Capítulo 01 incompleto.")

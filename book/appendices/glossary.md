@@ -26,3 +26,7 @@ Glossário inicial, ampliado conforme os capítulos.
 | TDD | Test-Driven Development; desenvolvimento guiado por testes. |
 | Tool | Operação que o agente pode acionar, diretamente ou via integração. |
 | Verify | Etapa de comprovação dos resultados por evidências; nome também usado por skills específicas. |
+
+---
+
+[Voltar ao sumário](../table_of_contents.md)

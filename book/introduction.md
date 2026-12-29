@@ -17,3 +17,7 @@ O estudo adota como hipótese inicial um harness híbrido: runtimes existentes, 
 Grill Me e SDD serão estudados no refinamento e na formalização de requisitos; TDD e Verify, na implementação e verificação. O livro não pressupõe que todas essas práticas devam ser aplicadas com a mesma intensidade a todas as tarefas.
 
 A versão inicial não disponibiliza um harness funcional. Ela estabelece a base teórica e a estrutura editorial para construí-lo progressivamente.
+
+---
+
+[Voltar ao sumário](table_of_contents.md)

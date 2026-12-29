@@ -7,3 +7,7 @@
 Formalizar especificações, contratos e critérios de aceite.
 
 Este capítulo será escrito após o estudo e a revisão dos conceitos correspondentes.
+
+---
+
+[← Anterior](08_discovery_and_grill_me.md) · [Sumário](../table_of_contents.md) · [Próximo →](10_planning_and_state.md)
