@@ -1,5 +1,7 @@
 # Ferramentas e método editorial
 
+Consulte o [playbook de desenvolvimento](playbooks/develop_chapter.md) para a sequência operacional, papéis, especificações e gates.
+
 ## Recomendações iniciais
 
 - Markdown: fonte de verdade.

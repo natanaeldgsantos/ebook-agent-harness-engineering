@@ -1,12 +1,12 @@
 # Roadmap editorial
 
-Versão atual: 0.1.0. O capítulo 02 está desenvolvido e em revisão; a próxima aula planejada é o capítulo 03.
+Versão atual: 0.1.0. Os capítulos 01 a 03 estão desenvolvidos e em revisão; o próximo capítulo planejado é o 04.
 
 | Capítulo | Título | Status |
 |---|---|---|
 | 01 | Fundamentos do Agent Harness | Em revisão — texto inicial desenvolvido |
 | 02 | Agent Runtime | Em revisão — texto inicial desenvolvido e revisado tecnicamente por agente |
-| 03 | Estrutura do projeto | Planejado |
+| 03 | Estrutura do projeto | Em revisão — texto inicial desenvolvido |
 | 04 | Context Engineering | Planejado |
 | 05 | Rules & Policies | Planejado |
 | 06 | Skill Engineering | Planejado |
@@ -26,6 +26,7 @@ Versão atual: 0.1.0. O capítulo 02 está desenvolvido e em revisão; a próxim
 ## Marco de continuidade
 
 - Consolidar o capítulo 01 com o leitor.
-- Consolidar o capítulo 02 com o leitor antes de iniciar o capítulo 03.
+- Consolidar os capítulos 02 e 03 com o leitor; iniciar o capítulo 04 somente após autorização.
+- Aplicar o [playbook editorial](playbooks/develop_chapter.md) a cada novo capítulo.
 - Atualizar glossário e referências a cada capítulo.
 - Avaliar licença, autoria e repositório privado antes da publicação.

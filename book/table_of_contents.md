@@ -18,7 +18,7 @@ Os capítulos marcados com `[pending]` ainda estão planejados ou em escrita. Os
 
 ## II — Arquitetura
 
-- [03 — Estrutura do projeto](part_02_architecture/03_project_structure.md) [pending]
+- [03 — Estrutura do projeto](part_02_architecture/03_project_structure.md)
 - [04 — Context Engineering](part_02_architecture/04_context_engineering.md) [pending]
 - [05 — Rules & Policies](part_02_architecture/05_rules_and_policies.md) [pending]
 

@@ -2,6 +2,10 @@
 
 ## Em desenvolvimento
 
+- Capítulo 03 — Estrutura do projeto: proposta de arquitetura mínima e híbrida evolutiva, fontes canônicas, adaptadores e verificações.
+- Formalizado o playbook editorial com papéis de editor, pesquisador e revisor, especificação por capítulo, registro de evidências e critérios de aceite.
+- Adicionado gate editorial a partir do capítulo 03, com 13 testes unitários, integração ao validador existente e à CI.
+
 - Sumário com marcadores `[pending]` sincronizados pelo status editorial dos capítulos; hook de pré-commit e verificação em CI para evitar divergências.
 
 - Capítulo 02 (Agent Runtime) desenvolvido, com pesquisa de fontes primárias e revisão técnica independente por agentes. Comparação contextual entre estratégias nativa, híbrida e própria.

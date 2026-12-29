@@ -4,6 +4,7 @@ import os
 import re
 import sys
 
+from validate_editorial import validate_editorial
 from sync_toc import chapter_status, expected_toc, PENDING_STATUSES, DEVELOPED_STATUSES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -92,7 +93,8 @@ for path in ROOT.rglob("*.md"):
             target = (path.parent / link.split("#", 1)[0]).resolve()
             if not target.exists():
                 errors.append(f"Link local inválido em {path.relative_to(ROOT)}: {link}")
+errors.extend(validate_editorial(ROOT))
 if errors:
     print("\n".join(errors), file=sys.stderr)
     sys.exit(1)
-print(f"OK: {len(chapters)} capítulos; configuração, links locais, status, marcadores do sumário, cabeçalhos, rodapés e Markdown verificados.")
+print(f"OK: {len(chapters)} capítulos; configuração, links locais, status, marcadores do sumário, cabeçalhos, rodapés Markdown e gates editoriais verificados.")

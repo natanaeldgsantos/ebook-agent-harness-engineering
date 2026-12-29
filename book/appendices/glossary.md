@@ -8,6 +8,10 @@ Glossário inicial, ampliado conforme os capítulos.
 
 | Termo | Definição |
 |---|---|
+| Adaptador de runtime | Integração que traduz, referencia ou materializa capacidades do núcleo para um runtime específico. |
+| Fonte canônica | Artefato reconhecido como referência autorizada de determinada informação. |
+| Projeção gerada | Artefato derivado de uma fonte canônica para atender a um formato ou caminho específico. |
+| CI | Continuous Integration; prática de integração acompanhada de verificações automatizadas. |
 | Agent Harness | Conjunto de mecanismos de software e engenharia que sustenta a execução controlada de agentes. |
 | Agent Runtime | Componente que coordena o ciclo de interação do agente com modelos e ferramentas. |
 | Agent Loop | Ciclo de interação com o modelo, processamento de ações e observações até uma condição de parada. |

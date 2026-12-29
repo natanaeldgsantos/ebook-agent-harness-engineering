@@ -6,13 +6,15 @@ Manter um livro técnico em português brasileiro, com Markdown como fonte canô
 
 ## Fluxo de trabalho
 
+A partir do capítulo 03, siga o [playbook editorial](editorial/playbooks/develop_chapter.md), com os papéis de editor, pesquisador e revisor. Ao desenvolver capítulo, realizar pesquisa e revisão independente por dois subagentes quando a delegação estiver disponível e autorizada; registrar a limitação se não estiver. Use spec antes da escrita e registre evidências da revisão.
+
 1. Leia o roadmap, o guia de estilo e o capítulo pertinente.
 2. Delimite o escopo solicitado; não desenvolva capítulos planejados sem autorização.
 3. Consulte fontes primárias para afirmações técnicas verificáveis; não invente referências, resultados ou versões.
 4. Preserve a separação entre fatos, propostas arquiteturais e hipóteses.
 5. Edite os arquivos Markdown do livro, não as saídas geradas em `dist/`.
 6. Registre mudanças relevantes em CHANGELOG.md e atualize o status do capítulo e o roadmap em conjunto.
-7. Execute `python scripts/sync_toc.py` para sincronizar os marcadores `[pending]` e `python scripts/validate_book.py` antes de preparar o commit; quando possível, renderize com Quarto.
+7. Execute `python scripts/sync_toc.py` para sincronizar os marcadores `[pending]`, `python -m unittest discover -s scripts -p 'test_*.py'` e `python scripts/validate_book.py` antes de preparar o commit; quando possível, renderize com Quarto.
 8. Em clones locais, ative o hook versionado com `git config core.hooksPath .githooks`. Nunca desative a validação para contornar erros.
 
 ## Skills editoriais selecionadas

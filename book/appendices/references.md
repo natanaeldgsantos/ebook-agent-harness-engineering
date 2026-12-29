@@ -27,6 +27,19 @@ Fontes efetivamente consultadas para a edição 0.1.0. A ausência de data nos d
 - OpenAI. [Guardrails and human review](https://developers.openai.com/api/docs/guides/agents/guardrails-approvals). Documentação de controles e aprovações.
 - IETF. [RFC 9110: HTTP Semantics, seção 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods). Junho de 2022. Definição de idempotência de métodos HTTP.
 
+## Capítulo 03
+
+- Lopopolo, Ryan. [Alavancando o Codex em um mundo centrado no agente](https://openai.com/pt-BR/index/harness-engineering/). OpenAI, 11 de fevereiro de 2026. Relato de experiência, não benchmark comparativo.
+- AGENTS.md. [AGENTS.md](https://agents.md/). Convenção aberta de instruções para agentes.
+- OpenAI. [Custom instructions with AGENTS.md](https://developers.openai.com/codex/guides/agents-md). Documentação da descoberta de instruções.
+- Anthropic. [How Claude remembers your project](https://code.claude.com/docs/en/memory). Documentação de memória, instruções e configurações de descoberta.
+- Agent Skills. [Specification](https://agentskills.io/specification). Especificação do formato de skills.
+- OpenAI. [Build skills](https://developers.openai.com/codex/skills). Documentação de descoberta e composição de skills.
+- Anthropic. [Extend Claude with skills](https://code.claude.com/docs/en/skills). Documentação de skills do Claude Code.
+- Git. [gitignore](https://git-scm.com/docs/gitignore). Documentação de arquivos ignorados.
+- Git. [githooks](https://git-scm.com/docs/githooks). Documentação de eventos e configuração de hooks.
+- GitHub. [Workflow syntax for GitHub Actions](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax). Documentação de workflows e CI.
+
 ## Produção editorial
 
 - Quarto. [Book Structure](https://quarto.org/docs/books/book-structure).
