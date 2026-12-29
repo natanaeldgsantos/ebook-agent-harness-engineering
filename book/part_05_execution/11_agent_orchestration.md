@@ -1,5 +1,9 @@
 # Agent Orchestration
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_04_methodologies/10_planning_and_state.md) · [Próximo →](12_execution_environment.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](../part_04_methodologies/10_planning_and_state.md) · [Sumário](../table_of_contents.md) · [Próximo →](12_execution_environment.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_04_methodologies/10_planning_and_state.md) · [Próximo →](12_execution_environment.md)

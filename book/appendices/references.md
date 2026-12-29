@@ -1,5 +1,9 @@
 # Referências bibliográficas
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](mcp_catalog.md)
+
+---
+
 Fontes efetivamente consultadas para a edição 0.1.0. A ausência de data nos documentos continuamente atualizados é intencional.
 
 ## Capítulo 01
@@ -20,4 +24,4 @@ As skills selecionadas orientam o trabalho editorial; não constituem evidência
 
 ---
 
-[Voltar ao sumário](../table_of_contents.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](mcp_catalog.md)

@@ -23,6 +23,7 @@ Priorizar o conteúdo; não ampliar o catálogo de skills ou introduzir novas de
 
 ## Restrições
 
+- Manter cabeçalho e rodapé de navegação idênticos nas páginas do livro, com links relativos para início, sumário, anterior e próximo quando aplicável.
 - Priorizar GitHub Flavored Markdown em todos os arquivos do livro: títulos simples e blocos Mermaid com identificador `mermaid`, sem chaves.
 - Manter adaptações específicas do Quarto na camada de publicação.
 - UTF-8, nomes em snake_case, exceto convenções de ferramentas (README.md, AGENTS.md, LICENSE, CHANGELOG.md).

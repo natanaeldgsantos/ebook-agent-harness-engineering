@@ -1,5 +1,9 @@
 # Planning & State Management
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](09_spec_driven_development.md) · [Próximo →](../part_05_execution/11_agent_orchestration.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](09_spec_driven_development.md) · [Sumário](../table_of_contents.md) · [Próximo →](../part_05_execution/11_agent_orchestration.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](09_spec_driven_development.md) · [Próximo →](../part_05_execution/11_agent_orchestration.md)

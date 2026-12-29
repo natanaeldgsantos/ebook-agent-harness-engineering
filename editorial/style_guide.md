@@ -13,7 +13,8 @@
 - Um arquivo Markdown por capítulo, com um único título H1.
 - Usar H2 para seções, H3 para subseções e listas apenas quando ajudam a leitura.
 - Números dos capítulos ficam no nome de arquivo e no sumário, não no título H1 (o Quarto pode numerá-los).
-- Manter o sumário centralizado em book/table_of_contents.md e os links de navegação entre capítulos.
+- Manter o sumário centralizado em book/table_of_contents.md.
+- Após o título H1 e no fim de cada página do livro, repetir a mesma linha de navegação: nome do livro, início, sumário, anterior e próximo (quando aplicável). Usar caminhos relativos, destacar a página corrente e separar a navegação do conteúdo com uma linha horizontal.
 - Usar GitHub Flavored Markdown (GFM) como formato canônico. Não inserir atributos de título específicos de Quarto/Pandoc no Markdown do livro.
 - Diagramas Mermaid devem usar blocos com identificador `mermaid`, sem chaves, e ter rótulos claros e explicação textual adjacente.
 - Adaptações para publicação Quarto são aplicadas em uma cópia temporária pelo script `scripts/publish_book.py`.

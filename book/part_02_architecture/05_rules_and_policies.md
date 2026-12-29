@@ -1,5 +1,9 @@
 # Rules & Policies
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](04_context_engineering.md) · [Próximo →](../part_03_capabilities/06_skill_engineering.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](04_context_engineering.md) · [Sumário](../table_of_contents.md) · [Próximo →](../part_03_capabilities/06_skill_engineering.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](04_context_engineering.md) · [Próximo →](../part_03_capabilities/06_skill_engineering.md)

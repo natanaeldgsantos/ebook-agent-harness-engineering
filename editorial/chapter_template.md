@@ -1,5 +1,7 @@
 # Título do capítulo
 
+<!-- Inserir navegação padronizada após o H1, conforme o guia de estilo. -->
+
 > Status editorial: em escrita
 
 ## Objetivos de aprendizagem
@@ -42,3 +44,5 @@ Conclusões e transição para o capítulo seguinte.
 ## Referências
 
 Fontes realmente consultadas, com links.
+
+<!-- Repetir a mesma navegação no rodapé do capítulo. -->

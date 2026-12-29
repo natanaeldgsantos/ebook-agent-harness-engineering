@@ -1,6 +1,7 @@
 """Adapta Markdown canônico (GFM) ao Quarto em um ambiente temporário."""
 from pathlib import Path
 import argparse
+import os
 import re
 import shutil
 import subprocess
@@ -23,6 +24,25 @@ def prepare(source: Path, target: Path) -> None:
         if path.parent == target / "book" and path.name in UNNUMBERED:
             content = re.sub(r"^(# [^\n]+)", r"\1 {.unnumbered}", content, count=1)
         content = re.sub(r"(?m)^```mermaid[ \t]*$", "```{mermaid}", content)
+        # The included home page is rendered from the project root, not book/.
+        home = target / "book" / "index.md"
+        root_index = target / "index.qmd"
+        render_dir = target if path == home else path.parent
+
+        def rebase_navigation(line: str) -> str:
+            if not line.startswith("**Agent Harness Engineering** ·"):
+                return line
+
+            def replace_link(match):
+                destination = (path.parent / match.group(2)).resolve()
+                if destination == home.resolve():
+                    destination = root_index.resolve()
+                relative = Path(os.path.relpath(destination, render_dir)).as_posix()
+                return f"[{match.group(1)}]({relative})"
+
+            return re.sub(r"\[([^\]\n]+)\]\(([^)\s]+)\)", replace_link, line)
+
+        content = "\n".join(rebase_navigation(line) for line in content.splitlines()) + "\n"
         path.write_text(content, encoding="utf-8")
 
 

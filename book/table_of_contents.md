@@ -1,5 +1,9 @@
 # Sumário
 
+**Agent Harness Engineering** · [Início](index.md) · **Sumário** · [← Anterior](introduction.md) · [Próximo →](part_01_foundations/01_agent_harness.md)
+
+---
+
 ## Abertura
 
 - [Prefácio](preface.md)
@@ -54,3 +58,7 @@
 - [Catálogo de skills](appendices/skills_catalog.md)
 - [Catálogo de MCPs](appendices/mcp_catalog.md)
 - [Referências bibliográficas](appendices/references.md)
+
+---
+
+**Agent Harness Engineering** · [Início](index.md) · **Sumário** · [← Anterior](introduction.md) · [Próximo →](part_01_foundations/01_agent_harness.md)

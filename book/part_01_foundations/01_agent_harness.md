@@ -1,5 +1,9 @@
 # Fundamentos do Agent Harness
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../table_of_contents.md) · [Próximo →](02_agent_runtime.md)
+
+---
+
 > **Status editorial:** em revisão — primeira versão do texto.
 
 ## Objetivos de aprendizagem
@@ -227,4 +231,4 @@ O próximo capítulo aprofundará o Agent Runtime: como o agente executa uma tar
 
 ---
 
-[← Anterior](../introduction.md) · [Sumário](../table_of_contents.md) · [Próximo →](02_agent_runtime.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../table_of_contents.md) · [Próximo →](02_agent_runtime.md)

@@ -1,5 +1,9 @@
 # Glossário
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_08_implementation/18_harness_blueprint.md) · [Próximo →](tools_catalog.md)
+
+---
+
 Glossário inicial, ampliado conforme os capítulos.
 
 | Termo | Definição |
@@ -29,4 +33,4 @@ Glossário inicial, ampliado conforme os capítulos.
 
 ---
 
-[Voltar ao sumário](../table_of_contents.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_08_implementation/18_harness_blueprint.md) · [Próximo →](tools_catalog.md)

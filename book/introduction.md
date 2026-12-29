@@ -1,5 +1,9 @@
 # Introdução
 
+**Agent Harness Engineering** · [Início](index.md) · [Sumário](table_of_contents.md) · [← Anterior](preface.md) · [Próximo →](table_of_contents.md)
+
+---
+
 ## Para quem é este livro
 
 Desenvolvedores, engenheiros de software e profissionais de tecnologia que desejam integrar agentes de IA ao ciclo de desenvolvimento, sem abrir mão de qualidade, segurança e manutenção.
@@ -20,4 +24,4 @@ A versão inicial não disponibiliza um harness funcional. Ela estabelece a base
 
 ---
 
-[Voltar ao sumário](table_of_contents.md)
+**Agent Harness Engineering** · [Início](index.md) · [Sumário](table_of_contents.md) · [← Anterior](preface.md) · [Próximo →](table_of_contents.md)

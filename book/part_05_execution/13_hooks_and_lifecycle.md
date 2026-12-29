@@ -1,5 +1,9 @@
 # Hooks & Lifecycle
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](12_execution_environment.md) · [Próximo →](../part_06_quality/14_verification.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](12_execution_environment.md) · [Sumário](../table_of_contents.md) · [Próximo →](../part_06_quality/14_verification.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](12_execution_environment.md) · [Próximo →](../part_06_quality/14_verification.md)

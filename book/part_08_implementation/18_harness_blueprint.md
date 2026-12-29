@@ -1,5 +1,9 @@
 # Harness Blueprint
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_07_optimization/17_harness_optimization.md) · [Próximo →](../appendices/glossary.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](../part_07_optimization/17_harness_optimization.md) · [Sumário](../table_of_contents.md) · [Próximo →](../appendices/glossary.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](../part_07_optimization/17_harness_optimization.md) · [Próximo →](../appendices/glossary.md)

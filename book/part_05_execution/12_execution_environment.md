@@ -1,5 +1,9 @@
 # Execution Environment
 
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](11_agent_orchestration.md) · [Próximo →](13_hooks_and_lifecycle.md)
+
+---
+
 > **Status editorial:** planejado — conteúdo ainda não desenvolvido.
 
 ## Objetivo previsto
@@ -10,4 +14,4 @@ Este capítulo será escrito após o estudo e a revisão dos conceitos correspon
 
 ---
 
-[← Anterior](11_agent_orchestration.md) · [Sumário](../table_of_contents.md) · [Próximo →](13_hooks_and_lifecycle.md)
+**Agent Harness Engineering** · [Início](../index.md) · [Sumário](../table_of_contents.md) · [← Anterior](11_agent_orchestration.md) · [Próximo →](13_hooks_and_lifecycle.md)

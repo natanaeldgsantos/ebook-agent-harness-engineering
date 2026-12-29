@@ -1,5 +1,6 @@
 """Validação estrutural local, sem dependências externas."""
 from pathlib import Path
+import os
 import re
 import sys
 
@@ -20,13 +21,37 @@ expected.update(p.relative_to(ROOT).as_posix() for p in (ROOT / "book/appendices
 if set(configured) != expected or len(configured) != len(expected):
     errors.append("A lista de renderização difere dos arquivos esperados.")
 toc_path = ROOT / "book/table_of_contents.md"
-toc_links = re.findall(r"\[[^\]\n]+\]\(([^)\s]+)\)", toc_path.read_text(encoding="utf-8")) if toc_path.is_file() else []
+toc_body = "\n".join(line for line in toc_path.read_text(encoding="utf-8").splitlines() if not line.startswith("**Agent Harness Engineering** ·")) if toc_path.is_file() else ""
+toc_links = re.findall(r"\[[^\]\n]+\]\(([^)\s]+)\)", toc_body)
 for chapter in chapters:
     relative = chapter.relative_to(ROOT / "book").as_posix()
     if toc_links.count(relative) != 1:
         errors.append(f"Capítulo ausente ou duplicado no sumário: {relative}")
-    if "[Sumário](../table_of_contents.md)" not in chapter.read_text(encoding="utf-8"):
-        errors.append(f"Link de retorno ao sumário ausente: {relative}")
+pages = [ROOT / ("book/index.md" if name == "index.qmd" else name) for name in configured]
+for i, page in enumerate(pages):
+    if not page.is_file():
+        continue
+
+    def nav_link(label, target):
+        if page == target:
+            return f"**{label}**"
+        relative = Path(os.path.relpath(target, page.parent)).as_posix()
+        return f"[{label}]({relative})"
+
+    items = [
+        "**Agent Harness Engineering**",
+        nav_link("Início", ROOT / "book/index.md"),
+        nav_link("Sumário", ROOT / "book/table_of_contents.md"),
+    ]
+    if i > 0:
+        items.append(nav_link("← Anterior", pages[i - 1]))
+    if i + 1 < len(pages):
+        items.append(nav_link("Próximo →", pages[i + 1]))
+    expected_nav = " · ".join(items)
+    lines = page.read_text(encoding="utf-8").strip().splitlines()
+    if len(lines) < 5 or lines[2] != expected_nav or lines[-1] != expected_nav:
+        errors.append(f"Navegação superior/inferior incorreta: {page.relative_to(ROOT)}")
+
 if numbers == list(range(1,19)):
     if len(chapters[0].read_text(encoding="utf-8").split()) < 1000:
         errors.append("Capítulo 01 incompleto.")
@@ -52,4 +77,4 @@ for path in ROOT.rglob("*.md"):
 if errors:
     print("\n".join(errors), file=sys.stderr)
     sys.exit(1)
-print(f"OK: {len(chapters)} capítulos; configuração, links locais, status e Markdown verificados.")
+print(f"OK: {len(chapters)} capítulos; configuração, links locais, status, cabeçalhos, rodapés e Markdown verificados.")
